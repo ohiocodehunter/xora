@@ -3,6 +3,8 @@
 Xora is a modern, responsive landing page built by following and coding along with a tutorial by **JS Mastery**.  
 This project was created as part of my frontend learning journey to understand real-world UI structure, layout patterns, and component-based development.
 
+https://xora-och.netlify.app/
+
 ---
 
 ## 📌 About the Project
@@ -53,3 +55,4 @@ Design inspiration and guidance were taken from a JS Mastery tutorial.
 
 Feedback and suggestions are always welcome!  
 This project represents my continuous learning and growth as a frontend developer.
+
